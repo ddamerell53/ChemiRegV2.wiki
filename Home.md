@@ -1,2 +1,1 @@
-
-[BatchUploading]
+[BatchUploading](BatchUploading)
