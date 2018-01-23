@@ -16,7 +16,9 @@ In both molcart_insert.icm and sgc_sync.py enter your database connection creden
 
 You will need to edit sgc_audit_client to make sure all table and column names match your local schema.  In addition you will need to do the same in molcart_insert.icm.
 
-Once you are ready to test run "python sgc_sync.py"
+Once you are ready to test run "python sgc_sync.py".
+
+# Technical description
 
 ```
 '_remote_provider_._data_request_objects_namedquery', {
