@@ -13,9 +13,11 @@ Next copy the template Molcart & Oracle update scripts
  cp sgc_template_sync.py sgc_sync.py
 ```
 
-In both molcart_insert.icm and sgc_sync.py enter your database connection credentials for Oracle and MySQL along with the ChemiReg username and password you'd like to use. 
+In both molcart_insert.icm and sgc_sync.py enter your database connection credentials for Oracle and MySQL along with the ChemiReg username and password you'd like to use (request from SGC Oxford if you don't already have a suitable account). 
 
-You will need to edit sgc_audit_client to make sure all table and column names match your local schema.  In addition you will need to do the same in molcart_insert.icm.
+You will need to edit sgc_audit_client.py and molcart_insert.icm to make sure all table and column names match your local schema. 
+
+Edit: src/chemireg_oracle_transaction.sql
 
 Once you are ready to test run "python sgc_sync.py".
 
