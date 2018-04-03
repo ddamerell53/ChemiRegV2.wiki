@@ -3,7 +3,7 @@ The code required to synchronize a local Scarab installation will vary between S
 
 The SGC Oxford synchronization scripts are included in the main ChemiReg repository so start by checking out the repository
 ```
- git pull https://github.com/ddamerell53/ChemiRegV2.git
+ git clone https://github.com/ddamerell53/ChemiRegV2.git
 ```
 
 Next copy the template Molcart & Oracle update scripts
